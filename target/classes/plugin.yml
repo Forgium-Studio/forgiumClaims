@@ -1,0 +1,18 @@
+name: ForgiumClaims
+version: 1.0.0
+main: com.forgium.claims.ForgiumClaims
+api-version: 1.21
+commands:
+  claim:
+    description: Open the claim management dialog.
+    usage: /claim
+  team:
+    description: Open the team management dialog hub.
+    usage: /team
+  unclaim:
+    description: Unclaim the current chunk.
+    usage: /unclaim
+permissions:
+  forgiumclaims.admin:
+    description: Administrator permissions for ForgiumClaims.
+    default: op

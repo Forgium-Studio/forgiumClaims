@@ -1,0 +1,8 @@
+# ForgiumNations Configuration
+# Ce plugin utilise désormais une base de données locale (SQLite).
+# Pas de configuration de base de données externe requise.
+
+power:
+  regeneration-per-minute: 0.2
+  death-penalty: 2.0
+  max-default: 10.0
